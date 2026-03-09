@@ -16,7 +16,7 @@
 
 </div>
 
-# Awesome CocoIndex
+# ❤️ Awesome CocoIndex
 
 A curated list of awesome projects, examples, and resources built with [CocoIndex](https://github.com/cocoindex-io/cocoindex).
 
