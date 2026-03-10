@@ -30,11 +30,11 @@ A curated list of awesome projects, examples, and resources built with [CocoInde
 
 🌟 Star if you like it!
 
-- https://github.com/cocoindex-io/cocoindex-code A super light-weight embedded code mcp (AST based) that just works - saves 70% token and improves speed for coding agent.
-- https://github.com/lancedb/cocoindex-lancedb-demo Incremental processing and maintaining data freshness with CocoIndex and LanceDB - store a multimodal dataset of recipe data (images + text) in LanceDB and keep it fresh with CocoIndex.
-- https://github.com/Laksh-star/competitive-intelligence Tavily ❤️ CocoIndex - Track competitor mentions across the web using AI-powered search and LLM extraction. Automatically monitors competitors, extracts competitive intelligence events, and stores structured data in PostgreSQL for analysis.
-- https://github.com/thisisharsh7/snorlax Local-first tool for analyzing GitHub issues and generating triage recommendations using AI.
-- https://github.com/VioletCranberry/coco-search Local-first hybrid semantic code search tool. Indexes codebases into PostgreSQL with pgvector embeddings via Ollama, combines vector similarity + keyword search with RRF fusion. Supports 30+ languages. Features CLI, MCP server, WEB dashboard and interactive REPL.
+- [cocoindex-io/cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) A super light-weight embedded code mcp (AST based) that just works - saves 70% token and improves speed for coding agent.
+- [lancedb/cocoindex-lancedb-demo](https://github.com/lancedb/cocoindex-lancedb-demo) Incremental processing and maintaining data freshness with CocoIndex and LanceDB - store a multimodal dataset of recipe data (images + text) in LanceDB and keep it fresh with CocoIndex.
+- [Laksh-star/competitive-intelligence](https://github.com/Laksh-star/competitive-intelligence) Tavily ❤️ CocoIndex - Track competitor mentions across the web using AI-powered search and LLM extraction. Automatically monitors competitors, extracts competitive intelligence events, and stores structured data in PostgreSQL for analysis.
+- [thisisharsh7/snorlax](https://github.com/thisisharsh7/snorlax) Local-first tool for analyzing GitHub issues and generating triage recommendations using AI.
+- [VioletCranberry/coco-search](https://github.com/VioletCranberry/coco-search) Local-first hybrid semantic code search tool. Indexes codebases into PostgreSQL with pgvector embeddings via Ollama, combines vector similarity + keyword search with RRF fusion. Supports 30+ languages. Features CLI, MCP server, WEB dashboard and interactive REPL.
 
 ## Blogs
 
