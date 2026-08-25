@@ -35,6 +35,7 @@ A curated list of awesome projects, examples, and resources built with [CocoInde
 - [Laksh-star/competitive-intelligence](https://github.com/Laksh-star/competitive-intelligence) Tavily ❤️ CocoIndex - Track competitor mentions across the web using AI-powered search and LLM extraction. Automatically monitors competitors, extracts competitive intelligence events, and stores structured data in PostgreSQL for analysis.
 - [thisisharsh7/snorlax](https://github.com/thisisharsh7/snorlax) Local-first tool for analyzing GitHub issues and generating triage recommendations using AI.
 - [VioletCranberry/coco-search](https://github.com/VioletCranberry/coco-search) Local-first hybrid semantic code search tool. Indexes codebases into PostgreSQL with pgvector embeddings via Ollama, combines vector similarity + keyword search with RRF fusion. Supports 30+ languages. Features CLI, MCP server, WEB dashboard and interactive REPL.
+- [stevereiner/flexible-graphrag](https://github.com/stevereiner/flexible-graphrag) Mix Flexible GraphRAG data sources, vector, search, property graph, RDF store targets, doc-processing (LiteParse, Docling, LlamaParse), native CocoIndex source/target connectors, functions in a CocoIndex pipeline inside and outside of the UI. KG auto-build, ontologies, hybrid search, AI query/chat, React, Angular, Vue, MCP server.
 
 ## Blogs
 
